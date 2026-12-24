@@ -2,6 +2,15 @@
 
 A full-stack event management and student registration app built with React (Vite), Express, MongoDB, and Mongoose.
 
+## DEPLOYMENT LINK
+
+Frontend:
+   https://fsd3-mt2-frontend-i16o.onrender.com/
+
+Backend:
+   https://fsd3-mt2-backend-ovjp.onrender.com/
+
+   
 ## Features
 
 - Create, search, list, and delete campus events.
@@ -78,4 +87,8 @@ Roll Number: **2500320100335**
 
 ## DEPLOYMENT LINK
 
-https://fsd3-mt2-frontend-i16o.onrender.com/
+Frontend:
+   https://fsd3-mt2-frontend-i16o.onrender.com/
+
+Backend:
+   https://fsd3-mt2-backend-ovjp.onrender.com/
