@@ -10,7 +10,7 @@ Frontend:
 Backend:
    https://fsd3-mt2-backend-ovjp.onrender.com/
 
-   
+
 ## Features
 
 - Create, search, list, and delete campus events.
