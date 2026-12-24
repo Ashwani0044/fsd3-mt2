@@ -12,6 +12,7 @@ const localOrigins = new Set([
   "http://127.0.0.1:5173",
   "http://localhost:4173",
   "http://127.0.0.1:4173",
+  "https://fsd3-mt2-backend-ovjp.onrender.com"
 ]);
 const configuredOrigins = (process.env.FRONTEND_URL || "")
   .split(",")
